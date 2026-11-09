@@ -1,0 +1,10 @@
+{
+  "description": "Connects customers with local motorcycle riders for rides, shopping and parcel delivery, while helping riders earn and admins manage operations.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
