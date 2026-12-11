@@ -1,0 +1,39 @@
+# Environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# Private datasets - never commit real/production data
+data/raw/**
+data/processed/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/**/README.md
+
+# Trained model artifacts - versioned via the model registry, not git
+models_store/**
+!models_store/.gitkeep
+!models_store/**/README.md
+
+# Logs
+*.log
+logs/
+
+# CatBoost writes per-run training diagnostics here by default (not an artifact)
+catboost_info/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
